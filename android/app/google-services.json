@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130718351833",
+    "project_id": "lawyer-system-74369",
+    "storage_bucket": "lawyer-system-74369.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130718351833:android:facb1856bf8694a97159c8",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSesi0E03GXeDQuU46SbHA0CPvq_pRr8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
